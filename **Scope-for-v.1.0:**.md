@@ -1,5 +1,5 @@
 **Registration flow**
-
+***
 Registration => Activation => Interview => Admission test => Approve.
 
 * Registration - initiated by users or admin, requires basic profile info, select course, emails sent to the user
@@ -15,13 +15,13 @@ User should be able to signup/login from Home page (login/pass for now. no OpenI
 **2. Manage users**
 Page where admin can create/edit/remove users. Admin can also change user status and role, assign/change course/classroom/test.
 Roles are: admin, applicant, student, teacher.
-User status: active/inactive (1,0)
-
-Applicant pages: profile, register for a course
-Teacher pages:  tests, classrooms, students. Basic user profile is a common page.
-mocks to be added.
-Admin pages: courses, tests, classrooms, users. Basic user profile is a common page.
-mocks to be added.
+User status: active/inactive (1,0)<br>
+![](https://drive.google.com/file/d/0B0hZWM4dopgcVmltYkhoTTNwSEE/view?usp=sha)<br>
+Applicant pages: profile, register for a course, tests(if assigned)<br>
+Student pages: profile, register for a course, tests(if assigned), classroom <br>
+Teacher pages:  profile, tests, classrooms, students.<br>
+Admin pages: profile, courses, tests, classrooms, users<br>
+mocks to be added.<br>
 
 **3. Manage courses**
 Page where admin can create/edit/remove courses. Newly added courses should be available for all applicants
