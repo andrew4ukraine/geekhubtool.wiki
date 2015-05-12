@@ -10,7 +10,7 @@ Registration => Activation => Interview => Admission test => Approve.
 * Approve - completed by admin, user chases role to student.
 
 **1. Sign up/Log in**
-User should be able to signup/login from Home page (login/pass for now. no OpenID)
+User should be able to signup/login from Home page (login/pass for now. no OpenID for now)
 
 **2. Manage users**
 Page where admin can create/edit/remove users. Admin can also change user status and role, assign/change course/classroom/test.
